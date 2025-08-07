@@ -1,0 +1,241 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  min-height: 100vh;
+  background-color: #caf0f8;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 10px;
+  width: 99%;
+  box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  display: flex;
+  background-color: #caf0f8;
+  justify-content: space-between;
+  align-items: center
+}
+
+.navSection {
+  display: flex;
+  align-items: center;
+  gap: 10px
+}
+
+.navSection>a {
+  text-decoration: none;
+  transition-duration: 0.3s;
+  color: black;
+  padding: 5px;
+}
+
+.navSection>a:hover {
+  background-color: #0077b6;
+  color: white;
+}
+
+.navSection>a:active {
+  background-color: #023e8a;
+  color: white;
+}
+
+input {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  background-color: #caf0f8;
+  transition-duration: 0.4s;
+  border-bottom-style: solid;
+  border-radius: 2px 2px 0px 0px;
+  padding: 4px 2px 4px 2px;
+  border-color: #000000;
+  border-width: 0px 0px 1px 0px;
+}
+
+input:hover {
+  background-color: #90e0ef;
+}
+
+input:focus {
+  background-color: #caf0f8;
+  outline: none;
+}
+
+.renameFile {
+  width: 100%;
+  font-size: 16px;
+  padding: 4px 2px 4px 0px;
+}
+
+button {
+  background-color: #00b4d8;
+  border-radius: 10px;
+  transition-duration: 0.1s;
+  border: none;
+  padding: 3px 7px 3px 7px
+}
+
+button:hover {
+  background-color: #0077b6;
+  color: white;
+}
+
+button:active {
+  background-color: #023e8a;
+  color: white;
+}
+
+hr {
+  color: #000001
+}
+
+form {
+  display: flex;
+  align-items: center;
+  flex-direction: column
+}
+
+form>div {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  padding: 5px;
+  justify-content: space-between;
+  min-width: 300px
+}
+
+.LoginRegisterPage {
+  padding: 20px;
+  max-width: 500px;
+  margin: 10% auto
+}
+
+.filePage {
+  padding: 10px;
+  max-width: 800px;
+  margin: 4% auto
+}
+
+.uploadBox {
+  border: 2px dashed #000000;
+  border-radius: 5px;
+  padding: 20px;
+  text-align: center;
+}
+
+.behindPopup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-Color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.popup {
+  background: #caf0f8;
+  padding: 10px;
+  border-radius: 8px;
+  max-width: 400px;
+  width: 100%
+}
+
+.popupFolder {
+  padding: 8px;
+  user-select: none;
+  background-color: #ade8f4;
+  margin-bottom: 4px;
+  cursor: pointer
+}
+
+.popupFolder:hover {
+  background-color: #90e0ef;
+}
+
+.popupFolder:active {
+  background-color: #48cae4;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: 5% 50% 10% 20% 10% 4%;
+  font-weight: bold;
+  padding: 8px 0;
+  border-bottom: 2px solid #000000
+}
+
+.headerColumn {
+  cursor: pointer
+}
+
+.starColumn {
+  text-align: center;
+  cursor: pointer;
+  font-size: 20px
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 5% 50% 10% 20% 10% 4%;
+  user-select: none;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid #000000
+}
+
+.row:hover {
+  background-color: #ade8f4;
+}
+
+.row:active {
+  background-color: #90e0ef;
+}
+
+.moreContent {
+  position: relative;
+  display: flex;
+  justify-content: flex-end
+}
+
+.fileMenu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  transition-duration: 0.4s;
+  background: #90e0ef;
+  box-shadow: 0 8px 16px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  border-radius: 4px;
+  z-index: 99;
+}
+
+.fileMenuItem {
+  padding: 5px 10px;
+  transition-duration: 0.1s;
+  cursor: pointer
+}
+
+.fileMenuItem:hover {
+  background-color: #0077b6;
+  color: white;
+}
+
+.fileMenuItem:active {
+  background-color: #023e8a;
+  color: white;
+}

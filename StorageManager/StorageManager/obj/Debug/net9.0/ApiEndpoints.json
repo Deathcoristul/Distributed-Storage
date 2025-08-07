@@ -1,0 +1,420 @@
+[
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "Delete",
+    "RelativePath": "api/File/{FileId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FileId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "CopyFile",
+    "RelativePath": "api/File/copy-file/{FileId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FileId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "folder",
+        "Type": "StorageManager.Models.TargetFolder",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "CopyFolder",
+    "RelativePath": "api/File/copy-folder/{FolderId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FolderId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "folder",
+        "Type": "StorageManager.Models.TargetFolder",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "CreateFolder",
+    "RelativePath": "api/File/create-folder",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "StorageManager.Models.FolderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "GetFiles",
+    "RelativePath": "api/File/files",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FolderId",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "DeleteFolder",
+    "RelativePath": "api/File/folder/{FolderId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FolderId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "GetFolders",
+    "RelativePath": "api/File/folders",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FolderId",
+        "Type": "System.Nullable\u00601[[System.Guid, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "GrantAccess",
+    "RelativePath": "api/File/grant-access",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "grantReq",
+        "Type": "StorageManager.Models.GrantAccessRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "GrantAccessFolder",
+    "RelativePath": "api/File/grant-access-folder",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "grantReq",
+        "Type": "StorageManager.Models.GrantAccessRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "InitiateDownload",
+    "RelativePath": "api/File/initiate-download/{FileId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FileId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "InitiateUpload",
+    "RelativePath": "api/File/initiate-upload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "uploadReq",
+        "Type": "StorageManager.Models.UploadRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "MoveFile",
+    "RelativePath": "api/File/move-file/{FileId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FileId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "folder",
+        "Type": "StorageManager.Models.TargetFolder",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "MoveFolder",
+    "RelativePath": "api/File/move-folder/{FolderId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FolderId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "folder",
+        "Type": "StorageManager.Models.TargetFolder",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "RemoveAccessFolder",
+    "RelativePath": "api/File/remove-access-folder/{FolderId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FolderId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "RemoveAccess",
+    "RelativePath": "api/File/remove-access/{FileId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FileId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "RenameFolder",
+    "RelativePath": "api/File/rename-folder/{FolderId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FolderId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "req",
+        "Type": "StorageManager.Models.FolderRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "Rename",
+    "RelativePath": "api/File/rename/{FileId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FileId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      },
+      {
+        "Name": "req",
+        "Type": "StorageManager.Models.RenameRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "GetSharedFiles",
+    "RelativePath": "api/File/shared",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "GetSharedFolderContent",
+    "RelativePath": "api/File/sharedFolder/{FolderId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FolderId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "Star",
+    "RelativePath": "api/File/star/{FileId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FileId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "StarFolder",
+    "RelativePath": "api/File/starFolder/{FolderId}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "FolderId",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.FileController",
+    "Method": "GetStarredFiles",
+    "RelativePath": "api/File/starred",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.UacController",
+    "Method": "Login",
+    "RelativePath": "api/Uac/login",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "StorageManager.Models.LoginRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.UacController",
+    "Method": "Update",
+    "RelativePath": "api/Uac/profile",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "StorageManager.Models.UpdateRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageManager.Controllers.UacController",
+    "Method": "Register",
+    "RelativePath": "api/Uac/register",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "StorageManager.Models.RegisterRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

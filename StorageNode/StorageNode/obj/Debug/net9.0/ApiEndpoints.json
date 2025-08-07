@@ -1,0 +1,96 @@
+[
+  {
+    "ContainingType": "StorageNode.Controllers.StorageController",
+    "Method": "Copy",
+    "RelativePath": "Storage/copy",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "StorageNode.Models.CopyRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageNode.Controllers.StorageController",
+    "Method": "Delete",
+    "RelativePath": "Storage/delete/{fileId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fileId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageNode.Controllers.StorageController",
+    "Method": "Download",
+    "RelativePath": "Storage/download/{fileId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fileId",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageNode.Controllers.StorageController",
+    "Method": "Heartbeat",
+    "RelativePath": "Storage/heartbeat",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageNode.Controllers.StorageController",
+    "Method": "Replicate",
+    "RelativePath": "Storage/replicate",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fileId",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "targetIp",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "targetPort",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "StorageNode.Controllers.StorageController",
+    "Method": "Upload",
+    "RelativePath": "Storage/upload",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]

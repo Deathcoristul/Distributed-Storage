@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StorageNode", "StorageNode\StorageNode.csproj", "{89093C0F-ED1B-41A4-BFA2-F2E5D341ECE9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StorageNode.Models", "StorageNode.Models\StorageNode.Models.csproj", "{AD186D91-8891-4A8D-BAAC-51C736BEA228}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89093C0F-ED1B-41A4-BFA2-F2E5D341ECE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89093C0F-ED1B-41A4-BFA2-F2E5D341ECE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89093C0F-ED1B-41A4-BFA2-F2E5D341ECE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89093C0F-ED1B-41A4-BFA2-F2E5D341ECE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD186D91-8891-4A8D-BAAC-51C736BEA228}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD186D91-8891-4A8D-BAAC-51C736BEA228}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD186D91-8891-4A8D-BAAC-51C736BEA228}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD186D91-8891-4A8D-BAAC-51C736BEA228}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C79483B8-4953-4C07-957E-85B9DE37AE4D}
+	EndGlobalSection
+EndGlobal
